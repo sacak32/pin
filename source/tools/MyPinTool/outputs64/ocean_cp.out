@@ -1,0 +1,469 @@
+--- TOTAL COUNTS ---
+Instruction Count = 4524796426
+Memory Count = 1689903743
+Local Read Count = 162781372
+Local Write Count = 11510332
+Remote Read Count = 1260359616
+Remote Write Count = 255252423
+--- AVERAGE COUNTS ---
+Instruction Count = 70699944
+Memory Count = 26404745
+Local Read Count = 2543458
+Local Write Count = 179848
+Remote Read Count = 19693119
+Remote Write Count = 3988319
+--- THREAD 0 COUNTS ---
+Instruction Count = 70898015
+Memory Count = 26474745
+Local Read Count = 2592245
+Local Write Count = 201166
+Remote Read Count = 19700768
+Remote Write Count = 3980566
+--- THREAD 1 COUNTS ---
+Instruction Count = 70282730
+Memory Count = 26249346
+Local Read Count = 2468213
+Local Write Count = 161600
+Remote Read Count = 19639153
+Remote Write Count = 3980380
+--- THREAD 2 COUNTS ---
+Instruction Count = 70432275
+Memory Count = 26334213
+Local Read Count = 2519125
+Local Write Count = 159523
+Remote Read Count = 19674377
+Remote Write Count = 3981188
+--- THREAD 3 COUNTS ---
+Instruction Count = 70775677
+Memory Count = 26411082
+Local Read Count = 2566134
+Local Write Count = 187695
+Remote Read Count = 19674182
+Remote Write Count = 3983071
+--- THREAD 4 COUNTS ---
+Instruction Count = 70802304
+Memory Count = 26419750
+Local Read Count = 2571698
+Local Write Count = 189544
+Remote Read Count = 19674333
+Remote Write Count = 3984175
+--- THREAD 5 COUNTS ---
+Instruction Count = 70433597
+Memory Count = 26332182
+Local Read Count = 2516475
+Local Write Count = 161898
+Remote Read Count = 19674677
+Remote Write Count = 3979132
+--- THREAD 6 COUNTS ---
+Instruction Count = 70784477
+Memory Count = 26418488
+Local Read Count = 2568987
+Local Write Count = 189957
+Remote Read Count = 19674989
+Remote Write Count = 3984555
+--- THREAD 7 COUNTS ---
+Instruction Count = 70786688
+Memory Count = 26419044
+Local Read Count = 2568753
+Local Write Count = 190179
+Remote Read Count = 19675401
+Remote Write Count = 3984711
+--- THREAD 8 COUNTS ---
+Instruction Count = 70808648
+Memory Count = 26403214
+Local Read Count = 2560415
+Local Write Count = 188215
+Remote Read Count = 19666506
+Remote Write Count = 3988078
+--- THREAD 9 COUNTS ---
+Instruction Count = 70504960
+Memory Count = 26367968
+Local Read Count = 2516204
+Local Write Count = 159210
+Remote Read Count = 19702322
+Remote Write Count = 3990232
+--- THREAD 10 COUNTS ---
+Instruction Count = 70845747
+Memory Count = 26446620
+Local Read Count = 2565543
+Local Write Count = 185595
+Remote Read Count = 19701980
+Remote Write Count = 3993502
+--- THREAD 11 COUNTS ---
+Instruction Count = 70848157
+Memory Count = 26447304
+Local Read Count = 2565432
+Local Write Count = 186219
+Remote Read Count = 19702415
+Remote Write Count = 3993238
+--- THREAD 12 COUNTS ---
+Instruction Count = 70503724
+Memory Count = 26370124
+Local Read Count = 2519277
+Local Write Count = 157403
+Remote Read Count = 19701763
+Remote Write Count = 3991681
+--- THREAD 13 COUNTS ---
+Instruction Count = 70845828
+Memory Count = 26446554
+Local Read Count = 2565414
+Local Write Count = 189723
+Remote Read Count = 19702063
+Remote Write Count = 3989354
+--- THREAD 14 COUNTS ---
+Instruction Count = 70877294
+Memory Count = 26456791
+Local Read Count = 2571313
+Local Write Count = 190180
+Remote Read Count = 19702762
+Remote Write Count = 3992536
+--- THREAD 15 COUNTS ---
+Instruction Count = 70853728
+Memory Count = 26453706
+Local Read Count = 2568485
+Local Write Count = 191303
+Remote Read Count = 19702556
+Remote Write Count = 3991362
+--- THREAD 16 COUNTS ---
+Instruction Count = 70875489
+Memory Count = 26437588
+Local Read Count = 2559398
+Local Write Count = 191950
+Remote Read Count = 19694047
+Remote Write Count = 3992193
+--- THREAD 17 COUNTS ---
+Instruction Count = 70349998
+Memory Count = 26282520
+Local Read Count = 2467209
+Local Write Count = 158585
+Remote Read Count = 19665592
+Remote Write Count = 3991134
+--- THREAD 18 COUNTS ---
+Instruction Count = 70508569
+Memory Count = 26371483
+Local Read Count = 2519239
+Local Write Count = 162612
+Remote Read Count = 19702488
+Remote Write Count = 3987144
+--- THREAD 19 COUNTS ---
+Instruction Count = 70875683
+Memory Count = 26456354
+Local Read Count = 2571222
+Local Write Count = 188270
+Remote Read Count = 19702602
+Remote Write Count = 3994260
+--- THREAD 20 COUNTS ---
+Instruction Count = 70500546
+Memory Count = 26366735
+Local Read Count = 2516353
+Local Write Count = 159334
+Remote Read Count = 19701582
+Remote Write Count = 3989466
+--- THREAD 21 COUNTS ---
+Instruction Count = 70842782
+Memory Count = 26445903
+Local Read Count = 2565849
+Local Write Count = 185405
+Remote Read Count = 19701384
+Remote Write Count = 3993265
+--- THREAD 22 COUNTS ---
+Instruction Count = 70857006
+Memory Count = 26454474
+Local Read Count = 2568022
+Local Write Count = 189044
+Remote Read Count = 19703333
+Remote Write Count = 3994075
+--- THREAD 23 COUNTS ---
+Instruction Count = 70854923
+Memory Count = 26454101
+Local Read Count = 2568393
+Local Write Count = 189208
+Remote Read Count = 19702811
+Remote Write Count = 3993689
+--- THREAD 24 COUNTS ---
+Instruction Count = 70886212
+Memory Count = 26440828
+Local Read Count = 2560135
+Local Write Count = 191264
+Remote Read Count = 19695116
+Remote Write Count = 3994313
+--- THREAD 25 COUNTS ---
+Instruction Count = 70352402
+Memory Count = 26283168
+Local Read Count = 2467169
+Local Write Count = 159186
+Remote Read Count = 19665997
+Remote Write Count = 3990816
+--- THREAD 26 COUNTS ---
+Instruction Count = 70504834
+Memory Count = 26367957
+Local Read Count = 2516272
+Local Write Count = 159163
+Remote Read Count = 19702233
+Remote Write Count = 3990289
+--- THREAD 27 COUNTS ---
+Instruction Count = 70511550
+Memory Count = 26372385
+Local Read Count = 2519257
+Local Write Count = 163682
+Remote Read Count = 19702917
+Remote Write Count = 3986529
+--- THREAD 28 COUNTS ---
+Instruction Count = 70875572
+Memory Count = 26456387
+Local Read Count = 2571378
+Local Write Count = 191906
+Remote Read Count = 19702490
+Remote Write Count = 3990613
+--- THREAD 29 COUNTS ---
+Instruction Count = 70354692
+Memory Count = 26283930
+Local Read Count = 2467484
+Local Write Count = 160639
+Remote Read Count = 19666088
+Remote Write Count = 3989719
+--- THREAD 30 COUNTS ---
+Instruction Count = 70859373
+Memory Count = 26455334
+Local Read Count = 2568423
+Local Write Count = 191522
+Remote Read Count = 19703452
+Remote Write Count = 3991937
+--- THREAD 31 COUNTS ---
+Instruction Count = 70852695
+Memory Count = 26453387
+Local Read Count = 2568188
+Local Write Count = 189232
+Remote Read Count = 19702629
+Remote Write Count = 3993338
+--- THREAD 32 COUNTS ---
+Instruction Count = 70881588
+Memory Count = 26439562
+Local Read Count = 2560142
+Local Write Count = 189558
+Remote Read Count = 19694465
+Remote Write Count = 3995397
+--- THREAD 33 COUNTS ---
+Instruction Count = 70349342
+Memory Count = 26282310
+Local Read Count = 2467370
+Local Write Count = 158352
+Remote Read Count = 19665368
+Remote Write Count = 3991220
+--- THREAD 34 COUNTS ---
+Instruction Count = 70504140
+Memory Count = 26367780
+Local Read Count = 2516314
+Local Write Count = 164318
+Remote Read Count = 19702121
+Remote Write Count = 3985027
+--- THREAD 35 COUNTS ---
+Instruction Count = 70504645
+Memory Count = 26370256
+Local Read Count = 2518868
+Local Write Count = 162718
+Remote Read Count = 19702146
+Remote Write Count = 3986524
+--- THREAD 36 COUNTS ---
+Instruction Count = 70844654
+Memory Count = 26446408
+Local Read Count = 2565971
+Local Write Count = 185023
+Remote Read Count = 19701538
+Remote Write Count = 3993876
+--- THREAD 37 COUNTS ---
+Instruction Count = 70866815
+Memory Count = 26453845
+Local Read Count = 2571463
+Local Write Count = 188370
+Remote Read Count = 19701139
+Remote Write Count = 3992873
+--- THREAD 38 COUNTS ---
+Instruction Count = 70839578
+Memory Count = 26449630
+Local Read Count = 2568248
+Local Write Count = 189400
+Remote Read Count = 19700698
+Remote Write Count = 3991284
+--- THREAD 39 COUNTS ---
+Instruction Count = 70843685
+Memory Count = 26450820
+Local Read Count = 2568361
+Local Write Count = 191822
+Remote Read Count = 19701171
+Remote Write Count = 3989466
+--- THREAD 40 COUNTS ---
+Instruction Count = 70881590
+Memory Count = 26439499
+Local Read Count = 2560184
+Local Write Count = 190512
+Remote Read Count = 19694413
+Remote Write Count = 3994390
+--- THREAD 41 COUNTS ---
+Instruction Count = 70342411
+Memory Count = 26280425
+Local Read Count = 2467402
+Local Write Count = 158834
+Remote Read Count = 19664380
+Remote Write Count = 3989809
+--- THREAD 42 COUNTS ---
+Instruction Count = 70501121
+Memory Count = 26366921
+Local Read Count = 2516459
+Local Write Count = 159807
+Remote Read Count = 19701598
+Remote Write Count = 3989057
+--- THREAD 43 COUNTS ---
+Instruction Count = 70494789
+Memory Count = 26367427
+Local Read Count = 2518983
+Local Write Count = 159790
+Remote Read Count = 19700620
+Remote Write Count = 3988034
+--- THREAD 44 COUNTS ---
+Instruction Count = 70846813
+Memory Count = 26447056
+Local Read Count = 2565864
+Local Write Count = 188961
+Remote Read Count = 19701954
+Remote Write Count = 3990277
+--- THREAD 45 COUNTS ---
+Instruction Count = 70866962
+Memory Count = 26453730
+Local Read Count = 2571131
+Local Write Count = 192495
+Remote Read Count = 19701347
+Remote Write Count = 3988757
+--- THREAD 46 COUNTS ---
+Instruction Count = 70846067
+Memory Count = 26451517
+Local Read Count = 2568278
+Local Write Count = 192164
+Remote Read Count = 19701628
+Remote Write Count = 3989447
+--- THREAD 47 COUNTS ---
+Instruction Count = 70848435
+Memory Count = 26452056
+Local Read Count = 2568028
+Local Write Count = 193966
+Remote Read Count = 19702052
+Remote Write Count = 3988010
+--- THREAD 48 COUNTS ---
+Instruction Count = 70874408
+Memory Count = 26437249
+Local Read Count = 2559630
+Local Write Count = 192665
+Remote Read Count = 19693701
+Remote Write Count = 3991253
+--- THREAD 49 COUNTS ---
+Instruction Count = 70337454
+Memory Count = 26278894
+Local Read Count = 2467198
+Local Write Count = 160040
+Remote Read Count = 19663774
+Remote Write Count = 3987882
+--- THREAD 50 COUNTS ---
+Instruction Count = 70503853
+Memory Count = 26367667
+Local Read Count = 2516243
+Local Write Count = 160313
+Remote Read Count = 19702114
+Remote Write Count = 3988997
+--- THREAD 51 COUNTS ---
+Instruction Count = 70499231
+Memory Count = 26368850
+Local Read Count = 2519159
+Local Write Count = 158344
+Remote Read Count = 19701193
+Remote Write Count = 3990154
+--- THREAD 52 COUNTS ---
+Instruction Count = 70877026
+Memory Count = 26456077
+Local Read Count = 2569486
+Local Write Count = 194817
+Remote Read Count = 19703923
+Remote Write Count = 3987851
+--- THREAD 53 COUNTS ---
+Instruction Count = 70858634
+Memory Count = 26454718
+Local Read Count = 2566940
+Local Write Count = 203294
+Remote Read Count = 19704325
+Remote Write Count = 3980159
+--- THREAD 54 COUNTS ---
+Instruction Count = 70852773
+Memory Count = 26452805
+Local Read Count = 2566533
+Local Write Count = 196171
+Remote Read Count = 19703736
+Remote Write Count = 3986365
+--- THREAD 55 COUNTS ---
+Instruction Count = 70847145
+Memory Count = 26451033
+Local Read Count = 2566143
+Local Write Count = 194484
+Remote Read Count = 19703196
+Remote Write Count = 3987210
+--- THREAD 56 COUNTS ---
+Instruction Count = 70889213
+Memory Count = 26441505
+Local Read Count = 2559190
+Local Write Count = 193844
+Remote Read Count = 19696213
+Remote Write Count = 3992258
+--- THREAD 57 COUNTS ---
+Instruction Count = 70363125
+Memory Count = 26288608
+Local Read Count = 2476651
+Local Write Count = 169008
+Remote Read Count = 19666716
+Remote Write Count = 3976233
+--- THREAD 58 COUNTS ---
+Instruction Count = 70521040
+Memory Count = 26374654
+Local Read Count = 2525607
+Local Write Count = 168810
+Remote Read Count = 19703821
+Remote Write Count = 3976416
+--- THREAD 59 COUNTS ---
+Instruction Count = 70516869
+Memory Count = 26375977
+Local Read Count = 2528473
+Local Write Count = 169365
+Remote Read Count = 19702988
+Remote Write Count = 3975151
+--- THREAD 60 COUNTS ---
+Instruction Count = 70844124
+Memory Count = 26448422
+Local Read Count = 2576617
+Local Write Count = 188748
+Remote Read Count = 19699654
+Remote Write Count = 3983403
+--- THREAD 61 COUNTS ---
+Instruction Count = 70855837
+Memory Count = 26456628
+Local Read Count = 2579236
+Local Write Count = 192152
+Remote Read Count = 19701031
+Remote Write Count = 3984209
+--- THREAD 62 COUNTS ---
+Instruction Count = 70871770
+Memory Count = 26457524
+Local Read Count = 2582244
+Local Write Count = 191397
+Remote Read Count = 19699949
+Remote Write Count = 3983934
+--- THREAD 63 COUNTS ---
+Instruction Count = 70875114
+Memory Count = 26440225
+Local Read Count = 2571252
+Local Write Count = 190378
+Remote Read Count = 19691636
+Remote Write Count = 3986959
+--- THREAD 64 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0

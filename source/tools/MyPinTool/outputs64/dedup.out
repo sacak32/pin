@@ -1,0 +1,670 @@
+--- TOTAL COUNTS ---
+Instruction Count = 6400000000
+Memory Count = 3628037924
+Local Read Count = 2094974372
+Local Write Count = 528476043
+Remote Read Count = 655371003
+Remote Write Count = 349216506
+Lock Count = 12703
+Unlock Count = 12686
+Barrier Count = 0
+--- AVERAGE COUNTS ---
+Instruction Count = 100000000
+Memory Count = 56688092
+Local Read Count = 32733974
+Local Write Count = 8257438
+Remote Read Count = 10240171
+Remote Write Count = 5456507
+Lock Count = 198
+Unlock Count = 198
+Barrier Count = 0
+--- THREAD 0 COUNTS ---
+Instruction Count = 71023
+Memory Count = 32274
+Local Read Count = 18580
+Local Write Count = 13219
+Remote Read Count = 185
+Remote Write Count = 290
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 1 COUNTS ---
+Instruction Count = 5767397
+Memory Count = 5253709
+Local Read Count = 807675
+Local Write Count = 1174588
+Remote Read Count = 2772217
+Remote Write Count = 499229
+Lock Count = 20
+Unlock Count = 20
+Barrier Count = 0
+--- THREAD 2 COUNTS ---
+Instruction Count = 84968560
+Memory Count = 57067072
+Local Read Count = 8451754
+Local Write Count = 776643
+Remote Read Count = 33767032
+Remote Write Count = 14071643
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 3 COUNTS ---
+Instruction Count = 85139534
+Memory Count = 57188380
+Local Read Count = 8470270
+Local Write Count = 774994
+Remote Read Count = 33837456
+Remote Write Count = 14105660
+Lock Count = 28
+Unlock Count = 28
+Barrier Count = 0
+--- THREAD 4 COUNTS ---
+Instruction Count = 84739703
+Memory Count = 56908732
+Local Read Count = 42074549
+Local Write Count = 14474458
+Remote Read Count = 24412
+Remote Write Count = 335313
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 5 COUNTS ---
+Instruction Count = 84743484
+Memory Count = 56911338
+Local Read Count = 42083437
+Local Write Count = 14476433
+Remote Read Count = 18583
+Remote Write Count = 332885
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 6 COUNTS ---
+Instruction Count = 84960426
+Memory Count = 57073258
+Local Read Count = 42206574
+Local Write Count = 14494939
+Remote Read Count = 17958
+Remote Write Count = 353787
+Lock Count = 28
+Unlock Count = 28
+Barrier Count = 0
+--- THREAD 7 COUNTS ---
+Instruction Count = 85333528
+Memory Count = 57232811
+Local Read Count = 42298789
+Local Write Count = 14583183
+Remote Read Count = 38307
+Remote Write Count = 312532
+Lock Count = 33
+Unlock Count = 33
+Barrier Count = 0
+--- THREAD 8 COUNTS ---
+Instruction Count = 84721953
+Memory Count = 56909940
+Local Read Count = 42085799
+Local Write Count = 14487557
+Remote Read Count = 16234
+Remote Write Count = 320350
+Lock Count = 28
+Unlock Count = 28
+Barrier Count = 0
+--- THREAD 9 COUNTS ---
+Instruction Count = 84882227
+Memory Count = 57003289
+Local Read Count = 42151853
+Local Write Count = 14510546
+Remote Read Count = 16887
+Remote Write Count = 324003
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 10 COUNTS ---
+Instruction Count = 85101873
+Memory Count = 57154763
+Local Read Count = 42264284
+Local Write Count = 14553944
+Remote Read Count = 17676
+Remote Write Count = 318859
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 11 COUNTS ---
+Instruction Count = 85186909
+Memory Count = 57206518
+Local Read Count = 42301186
+Local Write Count = 14534017
+Remote Read Count = 18990
+Remote Write Count = 352325
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 12 COUNTS ---
+Instruction Count = 84980337
+Memory Count = 57005838
+Local Read Count = 42124692
+Local Write Count = 14511499
+Remote Read Count = 57386
+Remote Write Count = 312261
+Lock Count = 29
+Unlock Count = 29
+Barrier Count = 0
+--- THREAD 13 COUNTS ---
+Instruction Count = 84778638
+Memory Count = 56912669
+Local Read Count = 42080083
+Local Write Count = 14494566
+Remote Read Count = 18073
+Remote Write Count = 319947
+Lock Count = 31
+Unlock Count = 31
+Barrier Count = 0
+--- THREAD 14 COUNTS ---
+Instruction Count = 27348176
+Memory Count = 18279256
+Local Read Count = 13491482
+Local Write Count = 4667116
+Remote Read Count = 11978
+Remote Write Count = 108680
+Lock Count = 20
+Unlock Count = 20
+Barrier Count = 0
+--- THREAD 15 COUNTS ---
+Instruction Count = 84722370
+Memory Count = 56909742
+Local Read Count = 42093062
+Local Write Count = 14502903
+Remote Read Count = 8757
+Remote Write Count = 305020
+Lock Count = 28
+Unlock Count = 28
+Barrier Count = 0
+--- THREAD 16 COUNTS ---
+Instruction Count = 84767121
+Memory Count = 56922948
+Local Read Count = 40427507
+Local Write Count = 14478790
+Remote Read Count = 1681261
+Remote Write Count = 335390
+Lock Count = 30
+Unlock Count = 30
+Barrier Count = 0
+--- THREAD 17 COUNTS ---
+Instruction Count = 84778061
+Memory Count = 56917682
+Local Read Count = 40421990
+Local Write Count = 14504293
+Remote Read Count = 1680985
+Remote Write Count = 310414
+Lock Count = 31
+Unlock Count = 31
+Barrier Count = 0
+--- THREAD 18 COUNTS ---
+Instruction Count = 79641334
+Memory Count = 18960942
+Local Read Count = 14038653
+Local Write Count = 4786522
+Remote Read Count = 26857
+Remote Write Count = 108910
+Lock Count = 550
+Unlock Count = 550
+Barrier Count = 0
+--- THREAD 19 COUNTS ---
+Instruction Count = 80114717
+Memory Count = 19105007
+Local Read Count = 14132711
+Local Write Count = 4826004
+Remote Read Count = 30851
+Remote Write Count = 115441
+Lock Count = 599
+Unlock Count = 599
+Barrier Count = 0
+--- THREAD 20 COUNTS ---
+Instruction Count = 74294188
+Memory Count = 17723150
+Local Read Count = 13108502
+Local Write Count = 4482582
+Remote Read Count = 29103
+Remote Write Count = 102963
+Lock Count = 566
+Unlock Count = 566
+Barrier Count = 0
+--- THREAD 21 COUNTS ---
+Instruction Count = 77486839
+Memory Count = 18441500
+Local Read Count = 13655282
+Local Write Count = 4649826
+Remote Read Count = 27455
+Remote Write Count = 108937
+Lock Count = 531
+Unlock Count = 531
+Barrier Count = 0
+--- THREAD 22 COUNTS ---
+Instruction Count = 75693683
+Memory Count = 18035981
+Local Read Count = 13347118
+Local Write Count = 4553255
+Remote Read Count = 28080
+Remote Write Count = 107528
+Lock Count = 545
+Unlock Count = 545
+Barrier Count = 0
+--- THREAD 23 COUNTS ---
+Instruction Count = 76611985
+Memory Count = 18270366
+Local Read Count = 13515254
+Local Write Count = 4615891
+Remote Read Count = 29673
+Remote Write Count = 109548
+Lock Count = 576
+Unlock Count = 576
+Barrier Count = 0
+--- THREAD 24 COUNTS ---
+Instruction Count = 77877873
+Memory Count = 18583446
+Local Read Count = 13745044
+Local Write Count = 4698247
+Remote Read Count = 31874
+Remote Write Count = 108281
+Lock Count = 619
+Unlock Count = 619
+Barrier Count = 0
+--- THREAD 25 COUNTS ---
+Instruction Count = 81757766
+Memory Count = 19465834
+Local Read Count = 14411552
+Local Write Count = 4908860
+Remote Read Count = 29509
+Remote Write Count = 115913
+Lock Count = 574
+Unlock Count = 574
+Barrier Count = 0
+--- THREAD 26 COUNTS ---
+Instruction Count = 79311144
+Memory Count = 18879787
+Local Read Count = 13978741
+Local Write Count = 4760714
+Remote Read Count = 28574
+Remote Write Count = 111758
+Lock Count = 552
+Unlock Count = 552
+Barrier Count = 0
+--- THREAD 27 COUNTS ---
+Instruction Count = 72228765
+Memory Count = 17259431
+Local Read Count = 12755774
+Local Write Count = 4366413
+Remote Read Count = 30523
+Remote Write Count = 106721
+Lock Count = 594
+Unlock Count = 594
+Barrier Count = 0
+--- THREAD 28 COUNTS ---
+Instruction Count = 79866952
+Memory Count = 19031780
+Local Read Count = 14084343
+Local Write Count = 4803030
+Remote Read Count = 30072
+Remote Write Count = 114335
+Lock Count = 584
+Unlock Count = 584
+Barrier Count = 0
+--- THREAD 29 COUNTS ---
+Instruction Count = 80827291
+Memory Count = 19262440
+Local Read Count = 14202939
+Local Write Count = 4844127
+Remote Read Count = 101489
+Remote Write Count = 113885
+Lock Count = 587
+Unlock Count = 587
+Barrier Count = 0
+--- THREAD 30 COUNTS ---
+Instruction Count = 61794419
+Memory Count = 14769437
+Local Read Count = 10917863
+Local Write Count = 3737193
+Remote Read Count = 26460
+Remote Write Count = 87921
+Lock Count = 537
+Unlock Count = 537
+Barrier Count = 0
+--- THREAD 31 COUNTS ---
+Instruction Count = 66209475
+Memory Count = 15779724
+Local Read Count = 11679007
+Local Write Count = 3988712
+Remote Read Count = 21927
+Remote Write Count = 90078
+Lock Count = 481
+Unlock Count = 481
+Barrier Count = 0
+--- THREAD 32 COUNTS ---
+Instruction Count = 61524378
+Memory Count = 14681111
+Local Read Count = 10859200
+Local Write Count = 3716850
+Remote Read Count = 22788
+Remote Write Count = 82273
+Lock Count = 478
+Unlock Count = 478
+Barrier Count = 0
+--- THREAD 33 COUNTS ---
+Instruction Count = 69277142
+Memory Count = 16552292
+Local Read Count = 12239678
+Local Write Count = 4193580
+Remote Read Count = 28434
+Remote Write Count = 90600
+Lock Count = 596
+Unlock Count = 596
+Barrier Count = 0
+--- THREAD 34 COUNTS ---
+Instruction Count = 234151618
+Memory Count = 147262405
+Local Read Count = 72512344
+Local Write Count = 12532642
+Remote Read Count = 40063125
+Remote Write Count = 22154294
+Lock Count = 189
+Unlock Count = 188
+Barrier Count = 0
+--- THREAD 35 COUNTS ---
+Instruction Count = 240915252
+Memory Count = 152431938
+Local Read Count = 74240013
+Local Write Count = 12644488
+Remote Read Count = 42194894
+Remote Write Count = 23352543
+Lock Count = 192
+Unlock Count = 191
+Barrier Count = 0
+--- THREAD 36 COUNTS ---
+Instruction Count = 232014535
+Memory Count = 146203640
+Local Read Count = 71917273
+Local Write Count = 12368440
+Remote Read Count = 40760859
+Remote Write Count = 21157068
+Lock Count = 166
+Unlock Count = 165
+Barrier Count = 0
+--- THREAD 37 COUNTS ---
+Instruction Count = 246848009
+Memory Count = 155919315
+Local Read Count = 76135408
+Local Write Count = 13029981
+Remote Read Count = 43443860
+Remote Write Count = 23310066
+Lock Count = 187
+Unlock Count = 186
+Barrier Count = 0
+--- THREAD 38 COUNTS ---
+Instruction Count = 252063864
+Memory Count = 159587118
+Local Read Count = 78399519
+Local Write Count = 13612173
+Remote Read Count = 44082499
+Remote Write Count = 23492927
+Lock Count = 187
+Unlock Count = 186
+Barrier Count = 0
+--- THREAD 39 COUNTS ---
+Instruction Count = 262841019
+Memory Count = 165997131
+Local Read Count = 81559836
+Local Write Count = 14427236
+Remote Read Count = 45392666
+Remote Write Count = 24617393
+Lock Count = 207
+Unlock Count = 206
+Barrier Count = 0
+--- THREAD 40 COUNTS ---
+Instruction Count = 250995358
+Memory Count = 158423496
+Local Read Count = 78110917
+Local Write Count = 14152954
+Remote Read Count = 42876158
+Remote Write Count = 23283467
+Lock Count = 203
+Unlock Count = 202
+Barrier Count = 0
+--- THREAD 41 COUNTS ---
+Instruction Count = 262290928
+Memory Count = 165839154
+Local Read Count = 81520133
+Local Write Count = 13716055
+Remote Read Count = 46792397
+Remote Write Count = 23810569
+Lock Count = 171
+Unlock Count = 170
+Barrier Count = 0
+--- THREAD 42 COUNTS ---
+Instruction Count = 174923789
+Memory Count = 110535206
+Local Read Count = 84623301
+Local Write Count = 25208230
+Remote Read Count = 8083
+Remote Write Count = 695592
+Lock Count = 137
+Unlock Count = 136
+Barrier Count = 0
+--- THREAD 43 COUNTS ---
+Instruction Count = 273897112
+Memory Count = 173204845
+Local Read Count = 84523102
+Local Write Count = 13988246
+Remote Read Count = 48823382
+Remote Write Count = 25870115
+Lock Count = 196
+Unlock Count = 195
+Barrier Count = 0
+--- THREAD 44 COUNTS ---
+Instruction Count = 281361916
+Memory Count = 178447336
+Local Read Count = 87028886
+Local Write Count = 14377955
+Remote Read Count = 49700233
+Remote Write Count = 27340262
+Lock Count = 212
+Unlock Count = 211
+Barrier Count = 0
+--- THREAD 45 COUNTS ---
+Instruction Count = 171636461
+Memory Count = 109096918
+Local Read Count = 83617036
+Local Write Count = 24802464
+Remote Read Count = 7259
+Remote Write Count = 670159
+Lock Count = 127
+Unlock Count = 126
+Barrier Count = 0
+--- THREAD 46 COUNTS ---
+Instruction Count = 297011147
+Memory Count = 187967543
+Local Read Count = 91523469
+Local Write Count = 15037392
+Remote Read Count = 51408175
+Remote Write Count = 29998507
+Lock Count = 253
+Unlock Count = 252
+Barrier Count = 0
+--- THREAD 47 COUNTS ---
+Instruction Count = 300016180
+Memory Count = 189935187
+Local Read Count = 92152223
+Local Write Count = 14799976
+Remote Read Count = 53287289
+Remote Write Count = 29695699
+Lock Count = 231
+Unlock Count = 230
+Barrier Count = 0
+--- THREAD 48 COUNTS ---
+Instruction Count = 241144756
+Memory Count = 152080463
+Local Read Count = 85501050
+Local Write Count = 20397411
+Remote Read Count = 31888434
+Remote Write Count = 14293568
+Lock Count = 167
+Unlock Count = 166
+Barrier Count = 0
+--- THREAD 49 COUNTS ---
+Instruction Count = 174933662
+Memory Count = 110606925
+Local Read Count = 84611924
+Local Write Count = 25236074
+Remote Read Count = 4524
+Remote Write Count = 754403
+Lock Count = 138
+Unlock Count = 137
+Barrier Count = 0
+--- THREAD 50 COUNTS ---
+Instruction Count = 1445123
+Memory Count = 806857
+Local Read Count = 472711
+Local Write Count = 198832
+Remote Read Count = 109120
+Remote Write Count = 26194
+Lock Count = 291
+Unlock Count = 290
+Barrier Count = 0
+--- THREAD 51 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 52 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 53 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 54 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 55 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 56 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 57 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 58 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 59 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 60 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 61 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 62 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 63 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
+--- THREAD 64 COUNTS ---
+Instruction Count = 0
+Memory Count = 0
+Local Read Count = 0
+Local Write Count = 0
+Remote Read Count = 0
+Remote Write Count = 0
+Lock Count = 0
+Unlock Count = 0
+Barrier Count = 0
